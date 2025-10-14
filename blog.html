@@ -1,0 +1,102 @@
+<!--  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Alerts & Blog - Campus Cyber Shield</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .blog-posts {
+            display: grid;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .blog-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .blog-card h2 {
+            color: #1f2937;
+            margin-bottom: 1rem;
+        }
+        
+        .blog-meta {
+            color: #6b7280;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>🛡️ Campus Cyber Shield</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="report-incident.html" class="nav-link">Report Incident</a>
+                <a href="blog.html" class="nav-link">Alerts</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main style="margin-top: 80px; padding: 2rem;">
+        <div class="container">
+            <h1>Cyber Alerts & Blog</h1>
+            <p>Stay updated with the latest security threats and tips</p>
+            
+            <div class="blog-posts">
+                <!-- Blog Post 1 -->
+                <article class="blog-card">
+                    <h2>New Phishing Campaign Targets University Students</h2>
+                    <div class="blog-meta">
+                        Posted on: March 15, 2024 | Category: Phishing
+                    </div>
+                    <p>We have noticed a rise in phishing emails pretending to be from the university's IT department. These emails ask students to verify their accounts by clicking on a link. Remember, the IT department will never ask for your password via email.</p>
+                    <a href="#" class="btn-link">Read more →</a>
+                </article>
+                
+                <!-- Blog Post 2 -->
+                <article class="blog-card">
+                    <h2>How to Secure Your Social Media Accounts</h2>
+                    <div class="blog-meta">
+                        Posted on: March 10, 2024 | Category: Social Media
+                    </div>
+                    <p>With the increasing cases of social media account takeovers, here are some steps to secure your accounts: use strong passwords, enable two-factor authentication, and be cautious of third-party apps.</p>
+                    <a href="#" class="btn-link">Read more →</a>
+                </article>
+                
+                <!-- Blog Post 3 -->
+                <article class="blog-card">
+                    <h2>Public Wi-Fi Safety Tips for Students</h2>
+                    <div class="blog-meta">
+                        Posted on: March 5, 2024 | Category: Wi-Fi Safety
+                    </div>
+                    <p>Using public Wi-Fi on campus? Make sure to use a VPN to encrypt your connection and avoid accessing sensitive accounts when connected to open networks.</p>
+                    <a href="#" class="btn-link">Read more →</a>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Campus Cyber Shield. Protecting students in the digital space.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
